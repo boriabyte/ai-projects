@@ -1,0 +1,48 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: SCARLAT_HORIA-MANEA_LIDIA-Etapa_1-Project_outline.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: plainnat.bst
+Reallocating 'name_of_file' (item size: 1) to 11 items.
+Database file #1: references.bib
+You've used 16 entries,
+            2773 wiz_defined-function locations,
+            679 strings with 9156 characters,
+and the built_in function-call counts, 12043 in all, are:
+= -- 1003
+> -- 1020
+< -- 12
++ -- 340
+- -- 324
+* -- 1071
+:= -- 1803
+add.period$ -- 47
+call.type$ -- 16
+change.case$ -- 156
+chr.to.int$ -- 16
+cite$ -- 32
+duplicate$ -- 444
+empty$ -- 766
+format.name$ -- 344
+if$ -- 2525
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 14
+newline$ -- 87
+num.names$ -- 64
+pop$ -- 341
+preamble$ -- 1
+purify$ -- 140
+quote$ -- 0
+skip$ -- 434
+stack$ -- 0
+substring$ -- 446
+swap$ -- 118
+text.length$ -- 10
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 176
+warning$ -- 0
+while$ -- 80
+width$ -- 0
+write$ -- 211

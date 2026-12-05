@@ -1,0 +1,13 @@
+# Install torch with CUDA first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+torch
+torchvision
+open_clip_torch
+faiss-cpu
+datasets
+huggingface_hub
+pandas
+pyarrow
+matplotlib
+tqdm
+tabulate

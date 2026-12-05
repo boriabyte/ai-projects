@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & Params (M) & Dim & Res. & Img/s & Text q. (ms) & Img q. (ms) & VRAM (GB) \\
+\midrule
+ViT-B-32 (OpenAI) & 151 & 512 & 224 & 2138 & 6.5 & 6.0 & 1.12 \\
+ViT-B-16 (OpenAI) & 150 & 512 & 224 & 523 & 6.4 & \textbf{5.8} & 1.11 \\
+ViT-L-14 (OpenAI) & 428 & 768 & 224 & 139 & 9.7 & 18.0 & 2.75 \\
+ViT-L-14-336 (OpenAI) & 428 & 768 & 336 & 63 & 6.3 & 16.6 & 3.47 \\
+\midrule
+ViT-B-32 (LAION-2B) & 151 & 512 & 224 & \textbf{2579} & 6.0 & 5.9 & 1.04 \\
+ViT-B-16 (LAION-2B) & 150 & 512 & 224 & 561 & 8.4 & 7.8 & 1.03 \\
+ViT-L-14 (LAION-2B) & 428 & 768 & 224 & 164 & \textbf{5.7} & 10.6 & 2.62 \\
+ViT-H-14 (LAION-2B) & 986 & 1024 & 224 & 86 & 22.6 & 22.0 & 5.52 \\
+\bottomrule
+\end{tabular}

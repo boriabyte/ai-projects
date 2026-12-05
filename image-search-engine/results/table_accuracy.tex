@@ -1,0 +1,17 @@
+\begin{tabular}{lccccccccc}
+\toprule
+ & \multicolumn{3}{c}{Flickr30k T$\rightarrow$I} & \multicolumn{3}{c}{COCO 5K T$\rightarrow$I} & \multicolumn{1}{c}{COCO I$\rightarrow$T} & \multicolumn{2}{c}{Pets I$\rightarrow$I} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-8}\cmidrule(lr){9-10}
+Model & R@1 & R@5 & R@10 & R@1 & R@5 & R@10 & R@1 & P@1 & mAP@R \\
+\midrule
+ViT-B-32 (OpenAI) & 58.8 & 83.5 & 90.0 & 30.4 & 55.9 & 66.9 & 50.2 & 79.4 & 22.0 \\
+ViT-B-16 (OpenAI) & 62.2 & 85.8 & 91.9 & 33.1 & 58.4 & 69.0 & 52.5 & 83.5 & 26.9 \\
+ViT-L-14 (OpenAI) & 64.9 & 87.2 & 92.1 & 36.5 & 61.0 & 71.1 & 56.3 & 90.1 & 37.6 \\
+ViT-L-14-336 (OpenAI) & 66.9 & 89.0 & 93.4 & 37.1 & 61.7 & 71.5 & 57.9 & 90.4 & 36.9 \\
+\midrule
+ViT-B-32 (LAION-2B) & 66.7 & 88.4 & 93.1 & 39.4 & 65.4 & 75.6 & 56.3 & 85.7 & 35.9 \\
+ViT-B-16 (LAION-2B) & 69.8 & 90.4 & 94.6 & 42.3 & 67.7 & 77.1 & 59.4 & 88.5 & 39.6 \\
+ViT-L-14 (LAION-2B) & 75.5 & 92.9 & 95.9 & 46.5 & 71.1 & 79.8 & 63.4 & \textbf{91.9} & \textbf{49.3} \\
+ViT-H-14 (LAION-2B) & \textbf{77.6} & \textbf{94.2} & \textbf{96.6} & \textbf{49.5} & \textbf{73.4} & \textbf{81.5} & \textbf{66.0} & 91.4 & 47.6 \\
+\bottomrule
+\end{tabular}
