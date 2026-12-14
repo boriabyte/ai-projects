@@ -1,0 +1,3 @@
+-r "../stage 2/requirements.txt"
+transformers>=4.46,<6
+scipy
